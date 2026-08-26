@@ -1,0 +1,30 @@
+---
+title: "Learning GitHub and Quarto for Data Science"
+author: "nickh"
+format: html
+editor: visual
+---
+
+## First thing (answer questions)
+
+- I think being a data scientist is about translating raw data into something consumable (and useful) for decision makers to make data-informed decisions.
+
+- I think data scientists and statisticians are similar in that they likely require similar backgrounds and technical knowledge. As I see it, I would guess statisticians have more of a theoretical knowledge and try to answer questions about the subject matter of statistics, whereas data scientists focus more on applying their knowledge to real-world situations (or, more precisely, to answer real-world questions using data).
+
+- At the moment, I feel like I'm learning both fields. I feel like I have more of an understanding of statistics, mostly because I have more experience (read, greater than none at all) with statistics from having completed ST 501 and seeing parallels between that and some of the course work I did as a mathematics grad student.
+
+## R code
+
+```{r}
+y<-density(iris$Petal.Width)
+class(y)
+typeof(y)
+structure(y)
+```
+
+Above, I am using R code to examine what attributes of the distribution created by the density function applied to the data in iris\$Petal.Width. Below, you see the plot of the data itself.
+
+```{r}
+#|echo: FALSE
+plot(y)
+```

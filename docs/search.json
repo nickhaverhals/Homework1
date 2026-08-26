@@ -1,0 +1,23 @@
+[
+  {
+    "objectID": "Homework1.html",
+    "href": "Homework1.html",
+    "title": "Learning GitHub and Quarto for Data Science",
+    "section": "",
+    "text": "I think being a data scientist is about translating raw data into something consumable (and useful) for decision makers to make data-informed decisions.\nI think data scientists and statisticians are similar in that they likely require similar backgrounds and technical knowledge. As I see it, I would guess statisticians have more of a theoretical knowledge and try to answer questions about the subject matter of statistics, whereas data scientists focus more on applying their knowledge to real-world situations (or, more precisely, to answer real-world questions using data).\nAt the moment, I feel like I’m learning both fields. I feel like I have more of an understanding of statistics, mostly because I have more experience (read, greater than none at all) with statistics from having completed ST 501 and seeing parallels between that and some of the course work I did as a mathematics grad student."
+  },
+  {
+    "objectID": "Homework1.html#first-thing-answer-questions",
+    "href": "Homework1.html#first-thing-answer-questions",
+    "title": "Learning GitHub and Quarto for Data Science",
+    "section": "",
+    "text": "I think being a data scientist is about translating raw data into something consumable (and useful) for decision makers to make data-informed decisions.\nI think data scientists and statisticians are similar in that they likely require similar backgrounds and technical knowledge. As I see it, I would guess statisticians have more of a theoretical knowledge and try to answer questions about the subject matter of statistics, whereas data scientists focus more on applying their knowledge to real-world situations (or, more precisely, to answer real-world questions using data).\nAt the moment, I feel like I’m learning both fields. I feel like I have more of an understanding of statistics, mostly because I have more experience (read, greater than none at all) with statistics from having completed ST 501 and seeing parallels between that and some of the course work I did as a mathematics grad student."
+  },
+  {
+    "objectID": "Homework1.html#r-code",
+    "href": "Homework1.html#r-code",
+    "title": "Learning GitHub and Quarto for Data Science",
+    "section": "R code",
+    "text": "R code\n\ny&lt;-density(iris$Petal.Width)\nclass(y)\n\n[1] \"density\"\n\ntypeof(y)\n\n[1] \"list\"\n\nstructure(y)\n\n\nCall:\n    density.default(x = iris$Petal.Width)\n\nData: iris$Petal.Width (150 obs.);  Bandwidth 'bw' = 0.2518\n\n       x                 y            \n Min.   :-0.6555   Min.   :0.0005219  \n 1st Qu.: 0.3222   1st Qu.:0.0830968  \n Median : 1.3000   Median :0.2650517  \n Mean   : 1.3000   Mean   :0.2551522  \n 3rd Qu.: 2.2778   3rd Qu.:0.4190136  \n Max.   : 3.2555   Max.   :0.4975026  \n\n\nAbove, I am using R code to examine what attributes of the distribution created by the density function applied to the data in iris$Petal.Width. Below, you see the plot of the data itself.\n\n#|echo: FALSE\nplot(y)"
+  }
+]
